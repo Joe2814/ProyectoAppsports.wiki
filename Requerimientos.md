@@ -2,5 +2,7 @@ Requerimientos
 
 |Requerimiento|Descripcion|
 |-|-|
-|R-01|Permitir registrar a los estudiantes con sus datos básicos (nombre, apellido, fecha de nacimiento, contacto, etc.).|
-|Joseph David Penagos Ardila|jpenagosa@ucentral.edu.co|
+|RQ-01|Permitir registrar a los estudiantes con sus datos básicos (nombre, apellido, fecha de nacimiento, contacto, etc.).|
+|RQ-O2|Los estudiantes se agruparán automáticamente en rangos de edad para facilitar la formación de grupos homogéneos.|
+|RQ-O2|Los estudiantes se agruparán automáticamente en rangos de edad para facilitar la formación de grupos homogéneos.|
+|RQ-O2|Los estudiantes se agruparán automáticamente en rangos de edad para facilitar la formación de grupos homogéneos.|
