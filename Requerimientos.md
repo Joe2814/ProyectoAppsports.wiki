@@ -109,6 +109,4 @@
 
 ---
 
-## Resumen
 
-El sistema debe garantizar un control eficiente del club deportivo, automatizando procesos clave como la gestión de asistencia, pagos y entrenamientos. Debe ser fácil de usar, accesible desde cualquier dispositivo y contar con notificaciones automáticas y reportes detallados para mejorar la administración del club.
