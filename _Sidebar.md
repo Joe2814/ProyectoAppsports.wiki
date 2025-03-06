@@ -1,5 +1,5 @@
 #### Modelo Conceptual 
-* [Descripcion del proyecto](Descripcion-del-proyecto)
+* [Descripción del proyecto](Descripción-del-proyecto)
 --------
 #### Analisis
 * [Requerimientos](Requerimientos)
