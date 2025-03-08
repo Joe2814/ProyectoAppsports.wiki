@@ -1,7 +1,7 @@
 # App Club Deportivo 
 
 ## Descripción del Proyecto
-Club Deportivo Innovatech es una aplicación móvil diseñada para la gestión integral de un club deportivo. La solución automatiza procesos clave como el registro de estudiantes, la planificación de entrenamientos, el control de asistencia y la administración de pagos de cuotas. La aplicación ofrece una interfaz intuitiva y segura que facilita la interacción entre administradores, entrenadores y estudiantes, optimizando la operación y organización del club.
+Es una aplicación móvil diseñada para la gestión integral de un club deportivo. La solución automatiza procesos clave como el registro de estudiantes, la planificación de entrenamientos, el control de asistencia y la administración de pagos de cuotas. La aplicación ofrece una interfaz intuitiva y segura que facilita la interacción entre administradores, entrenadores y estudiantes, optimizando la operación y organización del club.
 
 ## Objetivo
 Desarrollar una aplicación móvil eficiente y fácil de usar que optimice la gestión del club deportivo, reduciendo la carga administrativa y mejorando la transparencia y accesibilidad de la información para todos los usuarios.
