@@ -1,6 +1,6 @@
-| Código         | Nombre                                               | Prioridad | PHU |
-|----------------|------------------------------------------------------|-----------|-----|
-| [CU01](CU01)   | Registrar usuario (Administrador, Entrenador, Estudiante) | Alta      | M   |
+| Código         | Nombre                                               | Prioridad | PHU |Sprint 1|Sprint 2|Sprint 3|
+|----------------|------------------------------------------------------|-----------|-----|--------|--------|--------|
+| [CU01](CU01)   | Registrar usuario (Administrador, Entrenador, Estudiante) | Alta      | M   |x|
 | [CU02](CU02)   | Iniciar sesión                                       | Alta      | S   |
 | [CU03](CU03)   | Registrar estudiantes                                | Alta      | M   |
 | [CU04](CU04)   | Agrupar estudiantes por edad                         | Media     | S   |
