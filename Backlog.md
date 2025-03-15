@@ -1,6 +1,6 @@
 | Código         | Nombre                                               | Prioridad | PHU |Sprint 1|Sprint 2|Sprint 3|Sprint 4|Responsable|
 |----------------|------------------------------------------------------|-----------|-----|--------|--------|--------|--------|-----------|
-| [CU01](CU01)   | Registrar usuario (Administrador, Entrenador, Estudiante) | Alta      | M   |  x|        |        |        |Sebastián Beltrán|
+| [CU01](CU01)   | Registrar usuario (Administrador, Entrenador) | Alta      | M   |  x|        |        |        |Sebastián Beltrán|
 | [CU02](CU02)   | Iniciar sesión                                       | Alta      | S   |    x   |        |        |        |Joseph Penagos|
 | [CU03](CU03)   | Registrar estudiantes                                | Alta      | M   |    x   |        |        |        |Sebastián Beltrán|
 | [CU04](CU04)   | Agrupar estudiantes por edad                         | Media     | S   |        |    x   |        |        |Joseph Penagos|
