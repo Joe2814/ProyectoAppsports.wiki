@@ -13,9 +13,9 @@
 
 | Código | Historia de Usuario                                                                                                                                                     |
 |--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| CU01   | "Como administrador de la plataforma, quiero registrar usuario (Administrador, Entrenador) para gestionar los accesos al sistema."                                    |
-| CU02   | "Como usuario, quiero iniciar sesión en la plataforma para acceder a mis funcionalidades."                                                                              |
-| CU03   | "Como administrador de la plataforma, quiero registrar estudiantes para gestionar su información académica."                                                             |
+| CU11   | "Como entrenador, quiero programar entrenamientos para los grupos clasificados por edad para planificar las actividades de manera organizada."   |
+| CU13   | "Como entrenador, quiero registrar la participación de los estudiantes en los entrenamientos para evaluar su asistencia y progreso."                                                                              |
+| CU017   | "Como entrenador, quiero acceder solo a la gestión de entrenamientos y asistencia de estudiantes."                                                             |
 
 ---
 
@@ -32,9 +32,9 @@
 
 | HU    | Desarrollador   | ¿Qué hice?                                              | ¿Qué hago?                             | ¿Qué voy a hacer?                           |
 |-------|-----------------|---------------------------------------------------------|----------------------------------------|---------------------------------------------|
-| CU01  | Joseph Penagos  | Configuré la base de datos y la estructura del backend. | Implementando la API de registro.      | Probar la API y conectar con el frontend.   |
-| CU02  | Juan Beltran    | Configuré la lógica de inicio de sesión.                | Implementando la autenticación.        | Realizar pruebas de inicio de sesión.       |
-| CU03  | Joseph Penagos  | Registré la estructura para la gestión de estudiantes.  | Integrando el formulario de registro.  | Verificar conexión con la base de datos.    |
+| CU13  | Joseph Penagos  | Configuré la base de datos y la estructura del backend. | Implementando la API de registro.      | Probar la API y conectar con el frontend.   |
+| CU11  | Juan Beltran    | Configuré la pagina para visualizar los entrenamientos. | Implementando la entrenamientos.        | Probar la API |
+| CU17  | Joseph Penagos  | Configuré la pagina para que el entrenador pueda listar.  | Integrando el listado de estudiantes.  | Verificar conexión con la base de datos.    |
 
 *Última actualización: 29-03-2025*
 
@@ -52,8 +52,9 @@
 
 | HU    | Desarrollador   | ¿Qué hice?                                          | ¿Qué hago?                                    | ¿Qué voy a hacer?                              |
 |-------|-----------------|-----------------------------------------------------|-----------------------------------------------|------------------------------------------------|
-| CU01  | Joseph Penagos  | Corregí la API de registro y realicé pruebas iniciales. | Ajustando endpoints y manejo de errores.      | Continuar con pruebas de integración.          |
-| CU02  | Juan Beltran    | Ajusté la lógica de autenticación para mayor seguridad. | Implementando manejo de sesiones.             | Realizar pruebas de conexión y seguridad.      |
-| CU03  | Joseph Penagos  | Ajusté la interfaz del formulario de registro de estudiantes. | Integrando validaciones de datos.             | Realizar pruebas de funcionalidad.             |
+CU11 | Joseph Penagos | Integré el formulario y comencé la captura de datos de entrenamiento. | Realizando pruebas de funcionalidad del formulario. | Refinar validaciones y corregir errores detectados. | 
+CU13 | Juan Beltran | Probé el registro de participación con datos de prueba. | Corrigiendo errores menores en la API de asistencia. | Confirmar que el registro se almacene correctamente en la BD.| 
+CU017 | Joseph Penagos | Ajusté los mecanismos de seguridad para restringir el acceso. | Monitorizando el comportamiento del acceso y validando roles. | Finalizar ajustes.| 
+
 
 *Última actualización: 29-03-2025*
