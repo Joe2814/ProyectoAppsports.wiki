@@ -9,5 +9,5 @@
 * [Casos de uso](Casos-de-uso)
 * [Backlog](backlog)
 --------
-* [Daily sprint 1](Daily sprint 1)
+* [Daily sprint 1](Daily-sprint-1)
 --------
