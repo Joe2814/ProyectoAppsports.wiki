@@ -37,7 +37,7 @@
 
 ---
 ## Daily 2  
-**Fecha:** 29-03-2025 3:00 PM
+**Fecha:** 09-04-2025 3:00 PM
 
 **Asistentes:**  
 - Scrum Master: [Pendiente]  
@@ -52,4 +52,4 @@
 CU11 | Joseph Penagos | Integré el formulario y comencé la captura de datos de entrenamiento. | Realizando pruebas de funcionalidad del formulario. | Refinar validaciones y corregir errores detectados. | 
 CU13 | Juan Beltran | Probé el registro de participación con datos de prueba. | Corrigiendo errores menores en la API de asistencia. | Confirmar que el registro se almacene correctamente en la BD.| 
 
-*Última actualización: 29-03-2025*
+*Última actualización: 09-04-2025*
