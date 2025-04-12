@@ -12,5 +12,5 @@
 | [CU10](CU10)   | Generar informes financieros                         | Media     | L   |        |        |    x   |        |Joseph Penagos|
 | [CU11](CU11)   | Crear y programar entrenamientos                     | Alta      | M   |        |    x   |        |        |Sebastián Beltrán|
 | [CU12](CU12)   | Asignar entrenamientos automáticamente               | Alta      | L   |        |        |        |    x   |Joseph Penagos|
-| [CU13](CU13)   | Registrar participación en entrenamientos            | Media     | M   |        |        |        |   x    |Sebastián Beltrán|
+| [CU13](CU13)   | Listar participación en entrenamientos            | Media     | M   |        |        |        |   x    |Sebastián Beltrán|
 | [CU14](CU14)   | Acceder a perfil personal                            | Alta      | S   |        |    x   |        |        |Joseph Penagos|    
