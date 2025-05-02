@@ -9,4 +9,5 @@
 * [Backlog](backlog)
 --------
 * [Daily sprint 1](Daily-sprint-1)
+* [Daily sprint 2](Daily-sprint-2)
 --------
