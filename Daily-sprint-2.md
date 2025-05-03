@@ -36,7 +36,6 @@
 | HU01  | Juan Beltran      | Diseñé el formulario de registro de estudiantes en el frontend.        | Implementando la validación de datos.           | Conectar la UI con el endpoint de creación.         |
 | HU04  | Joseph Penagos    | Busqué y analicé la mejor estrategia para almacenar el historial.      | Creando vistas de consulta de asistencia.       | Integrar la vista con la base de datos.              |
 
-*Última actualización: 29-04-2025*
 
 ---
 
