@@ -1,6 +1,6 @@
-# Daily Sprint 1
+# Daily Sprint 2
 
-**Equipo del Sprint 1:**  
+**Equipo del Sprint 2:**  
 - **Scrum Master:** [Pendiente]  
 - **Product Owner:** ✔️  
 - **Developers:**  
@@ -9,7 +9,7 @@
 
 ---
 
-## Historias de Usuario Sprint 1
+## Historias de Usuario Sprint 2
 
 | Código | Historia de Usuario                                                                                                                                                                                 |
 |--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -36,25 +36,6 @@
 | HU01  | Juan Beltran      | Diseñé el formulario de registro de estudiantes en el frontend.        | Implementando la validación de datos.           | Conectar la UI con el endpoint de creación.         |
 | HU04  | Joseph Penagos    | Busqué y analicé la mejor estrategia para almacenar el historial.      | Creando vistas de consulta de asistencia.       | Integrar la vista con la base de datos.              |
 
-*Última actualización: 29-03-2025*
+*Última actualización: 30-04-2025*
 
 ---
-
-## Daily 2  
-**Fecha:** 27-04-2025 3:00 PM
-
-**Asistentes:**  
-- Scrum Master: [Pendiente]  
-- Product Owner: ✔️  
-- Joseph Penagos – Asistente  
-- Juan Beltran – Asistente  
-
-**Avances del día:**
-
-| HU    | Desarrollador     | ¿Qué hice?                                                                   | ¿Qué hago?                                          | ¿Qué voy a hacer?                                            |
-|-------|-------------------|------------------------------------------------------------------------------|-----------------------------------------------------|--------------------------------------------------------------|
-| HU01  | Juan Beltran      | Implementé el endpoint de creación de estudiantes en el backend.             | Realizando pruebas.                       | Ajustar errores de validación en el backend.                 |
-| HU03  | Juan Beltran     | Probé el registro de asistencia con datos de prueba.                         | Corrigiendo errores  en la API de asistencia.| Confirmar que el registro se almacene correctamente en la BD.|
-| HU04  | Joseph Penagos     | Creé la vista de historial de asistencia y conecté la API.                  | Probando la paginación y filtros.                    | Documentar el uso en el wiki y pulir detalles de UI.         |
-
-*Última actualización: 29-04-2025*
