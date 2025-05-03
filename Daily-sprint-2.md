@@ -53,8 +53,8 @@
 
 | HU    | Desarrollador     | ¿Qué hice?                                                                   | ¿Qué hago?                                          | ¿Qué voy a hacer?                                            |
 |-------|-------------------|------------------------------------------------------------------------------|-----------------------------------------------------|--------------------------------------------------------------|
-| HU01  | Juan Beltran      | Implementé el endpoint de creación de estudiantes en el backend.             | Realizando pruebas unitarias.                       | Ajustar errores de validación en el backend.                 |
-| HU03  | Juan Beltran     | Probé el registro de asistencia con datos de prueba.                         | Corrigiendo errores menores en la API de asistencia.| Confirmar que el registro se almacene correctamente en la BD.|
+| HU01  | Juan Beltran      | Implementé el endpoint de creación de estudiantes en el backend.             | Realizando pruebas.                       | Ajustar errores de validación en el backend.                 |
+| HU03  | Juan Beltran     | Probé el registro de asistencia con datos de prueba.                         | Corrigiendo errores  en la API de asistencia.| Confirmar que el registro se almacene correctamente en la BD.|
 | HU04  | Joseph Penagos     | Creé la vista de historial de asistencia y conecté la API.                  | Probando la paginación y filtros.                    | Documentar el uso en el wiki y pulir detalles de UI.         |
 
-*Última actualización: 09-04-2025*
+*Última actualización: 29-04-2025*
