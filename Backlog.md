@@ -15,3 +15,18 @@
 | [HU13](HU13)   | Registrar participación en entrenamientos            | Media     | M   |          |          |          | x        | @SebastiánBeltran    |
 | [HU14](HU14)   | Acceder a perfil personal                            | Alta      | S   |          | x        |          |          | @JosephPenagos       |
 | [HU15](HU15)   | Crear página                                         | Media     | M   |          |          |          | x        | @JosephPenagos       |
+
+
+
+Backlog Sprint 1
+
+| [HU11](HU11)   | Crear y programar entrenamientos                     | Alta      | M   |          | x        |          |          | @SebastiánBeltran    |
+| [HU13](HU13)   | Registrar participación en entrenamientos            | Media     | M   |          |          |          | x        | @SebastiánBeltran    |
+| [HU15](HU15)   | Crear página                                         | Media     | M   |          |          |          | x        | @JosephPenagos       |
+
+Backlog Sprint 2
+| [HU01](HU01)   | Registrar usuario (Administrador, Entrenador)        | Alta      | M   | x        |          |          |          | @SebastiánBeltran    |
+| [HU04](HU04)   | Agrupar estudiantes por edad                         | Media     | S   |          | x        |          |          | @JosephPenagos       |
+| [HU03](HU03)   | Registrar estudiantes                                | Alta      | M   | x        |          |          |          | @SebastiánBeltran    |
+| [HU04](HU04)   | Agrupar estudiantes por edad                         | Media     | S   |          | x        |          |          | @JosephPenagos       |
+
