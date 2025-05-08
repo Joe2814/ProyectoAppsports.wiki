@@ -4,7 +4,7 @@
 | [HU02](HU02)   | Iniciar sesión                                       | Alta      | S   | x        |          |          |          | @JosephPenagos       |
 | [HU03](HU03)   | Registrar estudiantes                                | Alta      | M   | x        |          |          |          | @SebastiánBeltran    |
 | [HU04](HU04)   | Agrupar estudiantes por edad                         | Media     | S   |          | x        |          |          | @JosephPenagos       |
-| [HU05](HU05)   | Registrar asistencia diaria                          | Alta      | M   |          | x        |          |          | @SebastiánBeltran    |
+| [HU05](HU05)   | Registrar asistencia diaria                          | Alta      | M   |          | x        |          |          | @JosephPenagos    |
 | [HU06](HU06)   | Consultar historial de asistencia                    | Alta      | M   |          |          | x        |          | @JosephPenagos       |
 | [HU07](HU07)   | Registrar pagos de cuotas                            | Alta      | M   |          |          | x        |          | @SebastiánBeltran    |
 | [HU08](HU08)   | Notificar pagos pendientes                           | Alta      | M   |          |          |          | x        | @JosephPenagos       |
