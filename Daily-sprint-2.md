@@ -38,7 +38,6 @@
 | HU04  | Joseph Penagos    | Busqué y analicé la mejor estrategia para almacenar el historial.      | Creando vistas de consulta de asistencia.       | Integrar la vista con la base de datos.              |
 | HU05  | Sebastian Beltran    | Busqué y analicé la mejor estrategia para registrar la asistencia.      | Diseñando la pantalla para registrar la asistencia.       | Integrar la vista con la base de datos.              |
 
-*Última actualización: 30-04-2025*
 
 ## Daily 2  
 **Fecha:** 02-05-2025 10:00 AM
