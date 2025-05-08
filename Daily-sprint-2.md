@@ -38,4 +38,17 @@
 
 *Última actualización: 30-04-2025*
 
----
+## Daily 2  
+**Fecha:** 02-05-2025 10:00 AM
+
+**Asistentes:**
+- **Scrum Master:** Juan Beltrán  
+- **Product Owner:** ✔️  
+- **Joseph Penagos – Developer**  
+- **Juan Beltrán – Developer**
+
+| HU   | Desarrollador    | ¿Qué hice?                                                          | ¿Qué hago?                                       | ¿Qué voy a hacer?                                      |
+|------|------------------|---------------------------------------------------------------------|---------------------------------------------------|--------------------------------------------------------|
+| HU03 | Joseph Penagos   | Finalicé la conexión de la API de asistencia con la base de datos.  | Desarrollando el endpoint para marcar asistencia. | Escribir tests unitarios para la nueva API.           |
+| HU01 | Juan Beltrán     | Implementé las reglas de validación de formulario (fechas, correos).| Ajustando feedback de errores en la UI.           | Redirigir al usuario tras registro exitoso.            |
+| HU04 | Joseph Penagos   | Monté la consulta de historial en backend con filtros de fecha.     | Diseñando la interfaz para visualizar ese historial.| Probar la consulta con datos reales y optimizar SQL.   |
