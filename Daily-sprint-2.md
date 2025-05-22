@@ -36,7 +36,7 @@
 | HU03  | Juan Beltran    | Configuré la base de datos y la estructura del backend.                | Implementando la API de registro de asistencia. | Probar la API y conectar con el frontend.            |
 | HU01  | Juan Beltran      | Diseñé el formulario de registro de estudiantes en el frontend.        | Implementando la validación de datos.           | Conectar la UI con el endpoint de creación.         |
 | HU04  | Joseph Penagos    | Busqué y analicé la mejor estrategia para almacenar el historial.      | Creando vistas de consulta de asistencia.       | Integrar la vista con la base de datos.              |
-| HU05  | Sebastian Beltran    | Busqué y analicé la mejor estrategia para registrar la asistencia.      | Diseñando la pantalla para registrar la asistencia.       | Integrar la vista con la base de datos.              |
+| HU05  | Joseph Penagos    | Busqué y analicé la mejor estrategia para registrar la asistencia.      | Diseñando la pantalla para registrar la asistencia.       | Integrar la vista con la base de datos.              |
 
 
 ## Daily 2  
@@ -53,4 +53,4 @@
 | HU03 | Joseph Penagos   | Finalicé la conexión de la API de asistencia con la base de datos.  | Desarrollando el endpoint para marcar asistencia. | Escribir tests unitarios para la nueva API.           |
 | HU01 | Juan Beltrán     | Implementé las reglas de validación de formulario (fechas, correos).| Ajustando feedback de errores en la UI.           | Redirigir al usuario tras registro exitoso.            |
 | HU04 | Joseph Penagos   | Monté la consulta de historial en backend con filtros de fecha.     | Diseñando la interfaz para visualizar ese historial.| Probar la consulta con datos reales y optimizar SQL.   |
-| HU05 | Sebastian Beltran   | Finalicé la conexión de la API de asistencia con la base de datos.     | Integrando la base de datos| Probar la consulta con datos reales y optimizar SQL.   |
+| HU05 | Joseph Penagos   | Finalicé la conexión de la API de asistencia con la base de datos.     | Integrando la base de datos| Probar la consulta con datos reales y optimizar SQL.   |
