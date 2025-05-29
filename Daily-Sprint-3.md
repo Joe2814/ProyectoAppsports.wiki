@@ -13,6 +13,7 @@
 # Sprint 3 – Dailys
 
 **Historias de Usuario Seleccionadas (Sprint 3):**  
+- **HU02** Iniciar sesión
 - **HU06** Consultar historial de asistencia  
 - **HU07** Registrar pagos de cuotas  
 - **HU09** Consultar historial de pagos  
