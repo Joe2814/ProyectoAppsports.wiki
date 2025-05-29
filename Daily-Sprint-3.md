@@ -9,11 +9,6 @@
 - **Joseph Penagos – Developer**  
 - **Juan Beltrán – Developer**
 
-**Historias de Usuario Seleccionadas (Sprint 3):**  
-- **HU06** Consultar historial de asistencia  
-- **HU07** Registrar pagos de cuotas  
-- **HU09** Consultar historial de pagos  
-
 ---
 # Sprint 3 – Dailys
 
