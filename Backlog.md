@@ -32,7 +32,7 @@
 
 | Código         | Nombre                                               | Prioridad | PHU | Responsable         |
 |----------------|------------------------------------------------------|-----------|-----|----------------------|
-| [HU01](HU01)   | Registrar usuario (Administrador, Entrenador)        | Alta      | M   | @SebastiánBeltran    |
+| [HU01](HU01)   | Iniciar sesion        | Alta      | M   | @SebastiánBeltran    |
 | [HU04](HU04)   | Listar estudiantes                         | Media     | S   | @JosephPenagos       |
 | [HU03](HU03)   | Registrar estudiantes                                | Alta      | M   | @JosephPenagos       |
 
