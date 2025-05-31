@@ -33,9 +33,9 @@
 | Código         | Nombre                                               | Prioridad | PHU | Responsable         |
 |----------------|------------------------------------------------------|-----------|-----|----------------------|
 | [HU01](HU01)   | Registrar usuario (Administrador, Entrenador)        | Alta      | M   | @SebastiánBeltran    |
-| [HU04](HU04)   | Agrupar estudiantes por edad                         | Media     | S   | @JosephPenagos       |
+| [HU04](HU04)   | Listar estudiantes                         | Media     | S   | @JosephPenagos       |
 | [HU03](HU03)   | Registrar estudiantes                                | Alta      | M   | @JosephPenagos       |
-| [HU05](HU05)   | Registrar asistencia diaria                          | Alta      | M   | @SebastiánBeltran    |
+
 
 ---
 
